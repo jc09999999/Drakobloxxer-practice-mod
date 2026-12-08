@@ -1,6 +1,6 @@
 **READ ME!!!**
 
-This mod is only configured for 1920/1080p monitors and is PC ONLY (sorry adm 😢:)
+This mod is only configured for 1920/1080p monitors and is PC ONLY (sorry adm 😢)
 
 
 **Requirements**
