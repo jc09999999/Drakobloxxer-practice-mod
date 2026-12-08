@@ -19,3 +19,6 @@ REFRESH_X1
 REFRESH_Y1
 REFRESH_X2
 REFRESH_Y2
+
+SETUP
+Download all the files, put them into the same folder and run it with the Python Terminal
