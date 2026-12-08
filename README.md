@@ -1,8 +1,9 @@
-READ ME!!!
+**READ ME!!!**
 
 This mod is only configured for 1920/1080p monitors and is PC ONLY
 
-Requirements
+
+**Requirements**
 -Python 3
 
 -pynput
@@ -11,7 +12,8 @@ Install pynput using
 
 pip install pynput
 
-Custom resolution setup
+
+**Custom resolution setup**
 
 If you have a different type of display resolution, you can change these values in the code
 
@@ -29,7 +31,8 @@ REFRESH_Y1
 REFRESH_X2
 REFRESH_Y2
 
-SETUP
+
+**SETUP**
 1.Download the .ZIP file from GitHub
 
 2.Extract all files
@@ -42,7 +45,8 @@ pip install pynput
 
 5. Run: python Drakobloxxer_practice.py
 
-Features
+
+**Features**
 
 Adjustable timer with 3.5, 3.0, 2.5, 2.0, 1.5 presets
 
@@ -50,7 +54,7 @@ Camera map and camera keybinds are automatically detected without affecting game
 
 Cakewalk sound effects (very tuff and cool)
 
-Note
+**Note**
 
 This project was created as a practice tool for the Drakobloxxer mechanic in the Roblox mode from Five Nights At The Warehouse "Cakewalk" By FULGstudios
 
